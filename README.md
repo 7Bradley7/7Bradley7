@@ -12,8 +12,8 @@ Hi, I'm Bradley 👋 — 5th-year software engineering student at **Epitech Pari
 <a href="https://playforward.fr"><img src="assets/playforward.jpg" alt="PlayForward" width="220"></a>
 **[PlayForward](https://playforward.fr)** — indie game recommendations & community hub, team of 5, scrum. React 19, TypeScript, Vite, Tailwind CSS, accessibility (WCAG) linting
 
-<a href="https://github.com/7Bradley7/miraiko-mirror"><img src="assets/miraiko.jpg" alt="Miraiko browse page" width="220"></a>
-**[Miraiko](https://github.com/7Bradley7/miraiko-mirror)** — anime & manga recommendations that explain *why*, with AniList import (in progress, [miraiko.vercel.app](https://miraiko.vercel.app)). Next.js 16, React 19, Tailwind CSS 4
+<a href="https://miraiko.fr"><img src="assets/miraiko.jpg" alt="Miraiko browse page" width="220"></a>
+**[Miraiko](https://miraiko.fr)** — anime & manga tracker synced with AniList: update progress, rate and rank your favourites, with personalised recommendations that explain *why* coming next. Next.js 16, React 19, Tailwind CSS 4
 
 <a href="https://github.com/7Bradley7/air-974-mirror"><img src="assets/air974.jpg" alt="AIR 974 console home screen (Figma mockup)" width="220"></a>
 **[AIR 974](https://github.com/7Bradley7/air-974-mirror)** — browser game console where your phones are the controllers: room code, real-time presses, latency measured on the phone. **Project lead** (product owner & scrum master): I run the Notion, sprint planning, task assignment, GitHub code reviews and retrospectives, and own the front end, accessibility & brand identity
